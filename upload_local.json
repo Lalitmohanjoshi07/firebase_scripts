@@ -1,0 +1,541 @@
+{
+    "adaptcharge": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "IN",
+        "scheme": "adaptcharge"
+    },
+    "addavolt": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "IS",
+        "scheme": "addavolt"
+    },
+    "astroenergy": {
+        "languages": [
+            "en",
+            "hy"
+        ],
+        "countryCode": "AM",
+        "scheme": "astroenergy"
+    },
+    "blexxon": {
+        "languages": [
+            "en",
+            "es"
+        ],
+        "countryCode": "MX",
+        "scheme": "blexxon"
+    },
+    "cam-ev": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "KH",
+        "scheme": "cam-ev"
+    },
+    "chargenet": {
+        "languages": [
+            "en",
+            "hy"
+        ],
+        "countryCode": "AM",
+        "scheme": "chargenet"
+    },
+    "cve-angola": {
+        "languages": [
+            "en",
+            "pt"
+        ],
+        "countryCode": "AO",
+        "scheme": "cve-angola"
+    },
+    "djt-ev": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "IN",
+        "scheme": "djt-ev"
+    },
+    "dogon": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "US",
+        "scheme": "dogon"
+    },
+    "easytouch": {
+        "languages": [
+            "en",
+            "ar"
+        ],
+        "countryCode": "AE",
+        "scheme": "easytouch"
+    },
+    "edgetech": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "US",
+        "scheme": "edgetech"
+    },
+    "electra": {
+        "languages": [
+            "en",
+            "ar"
+        ],
+        "countryCode": "EG",
+        "scheme": "electra"
+    },
+    "electricone": {
+        "languages": [
+            "es",
+            "en"
+        ],
+        "countryCode": "MX",
+        "scheme": "electricone"
+    },
+    "eurocharge": {
+        "languages": [
+            "en",
+            "cs"
+        ],
+        "countryCode": "CZ",
+        "scheme": "eurocharge"
+    },
+    "ev2x": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "US",
+        "scheme": "ev2x"
+    },
+    "evolt": {
+        "languages": [
+            "en",
+            "hy"
+        ],
+        "countryCode": "AM",
+        "scheme": "evolt"
+    },
+    "evoltx": {
+        "languages": [
+            "en",
+            "es",
+            "de",
+            "fr",
+            "it",
+            "hu",
+            "cs",
+            "pt",
+            "hy",
+            "bg",
+            "ar",
+            "he",
+            "is",
+            "mk",
+            "ne"
+        ],
+        "countryCode": "US",
+        "scheme": "evoltx"
+    },
+    "evpoint": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "MT",
+        "scheme": "evpoint"
+    },
+    "ferche-energy": {
+        "languages": [
+            "en",
+            "es"
+        ],
+        "countryCode": "MX",
+        "scheme": "ferche-energy"
+    },
+    "flow": {
+        "languages": [
+            "en",
+            "ar"
+        ],
+        "countryCode": "OM",
+        "scheme": "flow"
+    },
+    "futureev": {
+        "languages": [
+            "en",
+            "hu"
+        ],
+        "countryCode": "US",
+        "scheme": "futureev"
+    },
+    "gpstation": {
+        "languages": [
+            "en",
+            "bg"
+        ],
+        "countryCode": "BG",
+        "scheme": "gpstation"
+    },
+    "hamro": {
+        "languages": [
+            "en",
+            "ne"
+        ],
+        "countryCode": "",
+        "scheme": "hamro"
+    },
+    "hled": {
+        "languages": [
+            "en",
+            "is"
+        ],
+        "countryCode": "IS",
+        "scheme": "hled"
+    },
+    "iconnex": {
+        "languages": [
+            "en",
+            "es"
+        ],
+        "countryCode": "CO",
+        "scheme": "iconnex"
+    },
+    "ipitz": {
+        "languages": [
+            "es",
+            "en"
+        ],
+        "countryCode": "MX",
+        "scheme": "ipitz"
+    },
+    "lawesgo-charge": {
+        "languages": [
+            "en",
+            "mk"
+        ],
+        "countryCode": "MK",
+        "scheme": "lawesgo-charge"
+    },
+    "nova-charge": {
+        "languages": [
+            "en",
+            "es"
+        ],
+        "countryCode": "AR",
+        "scheme": "nova-charge"
+    },
+    "ollem": {
+        "languages": [
+            "en",
+            "pt"
+        ],
+        "countryCode": "BR",
+        "scheme": "ollem"
+    },
+    "ona-electric": {
+        "languages": [
+            "en",
+            "ar"
+        ],
+        "countryCode": "EG",
+        "scheme": "ona-electric"
+    },
+    "oped-energy": {
+        "languages": [
+            "en",
+            "fr"
+        ],
+        "countryCode": "CI",
+        "scheme": "oped-energy"
+    },
+    "plugga": {
+        "languages": [
+            "en",
+            "pt"
+        ],
+        "countryCode": "BR",
+        "scheme": "plugga"
+    },
+    "powergo": {
+        "languages": [
+            "en",
+            "sr"
+        ],
+        "countryCode": "BA",
+        "scheme": "powergo"
+    },
+    "publicharge": {
+        "languages": [
+            "es",
+            "en"
+        ],
+        "countryCode": "MX",
+        "scheme": "publicharge"
+    },
+    "quickcharge": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "US",
+        "scheme": "quickcharge"
+    },
+    "sandbox": {
+        "languages": [
+            "en",
+            "es",
+            "de",
+            "fr",
+            "it",
+            "hu",
+            "cs",
+            "pt",
+            "hy",
+            "bg",
+            "ar",
+            "he",
+            "is",
+            "mk",
+            "ne",
+            "sr",
+            "id"
+        ],
+        "countryCode": "US",
+        "scheme": "sandbox"
+    },
+    "spim-energies": {
+        "languages": [
+            "fr",
+            "en"
+        ],
+        "countryCode": "FR",
+        "scheme": "spim-energies"
+    },
+    "stormi": {
+        "languages": [
+            "en",
+            "hu"
+        ],
+        "countryCode": "HU",
+        "scheme": "stormi"
+    },
+    "sun-mobility": {
+        "languages": [
+            "en",
+            "id"
+        ],
+        "countryCode": "ID",
+        "scheme": "sun-mobility"
+    },
+    "urbanenergy": {
+        "languages": [
+            "en",
+            "he"
+        ],
+        "countryCode": "IL",
+        "scheme": "urbanenergy"
+    },
+    "volton": {
+        "languages": [
+            "en",
+            "hy"
+        ],
+        "countryCode": "AM",
+        "scheme": "volton"
+    },
+    "wecharge-hyper": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "PH",
+        "scheme": "wecharge-hyper"
+    },
+    "winoenergy": {
+        "languages": [
+            "en",
+            "fr"
+        ],
+        "countryCode": "CI",
+        "scheme": "winoenergy"
+    },
+    "anis-transport": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "PH",
+        "scheme": "anis-transport"
+    },
+    "chargium": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "",
+        "scheme": "chargium"
+    },
+    "citadelpower": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "NG",
+        "scheme": "citadelpower"
+    },
+    "ebo-charge": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "NG",
+        "scheme": "ebo-charge"
+    },
+    "el-monde": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "UK",
+        "scheme": "el-monde"
+    },
+    "elektrocomp": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "CZ",
+        "scheme": "elektrocomp"
+    },
+    "enerxia": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "PH",
+        "scheme": "enerxia"
+    },
+    "eumecon": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "AE",
+        "scheme": "eumecon"
+    },
+    "evchargehero": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "US",
+        "scheme": "evchargehero"
+    },
+    "evs-jordan": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "JO",
+        "scheme": "evs-jordan"
+    },
+    "green-infrastructure": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "NP",
+        "scheme": "green-infrastructure"
+    },
+    "igerupo": {
+        "languages": [
+            "en",
+            "es"
+        ],
+        "countryCode": "CO",
+        "scheme": "igerupo"
+    },
+    "inges": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "",
+        "scheme": "inges"
+    },
+    "inovbra": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "",
+        "scheme": "inovbra"
+    },
+    "integra-energy": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "BR",
+        "scheme": "integra-energy"
+    },
+    "intelimeter": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "MX",
+        "scheme": "intelimeter"
+    },
+    "kilow": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "SA",
+        "scheme": "kilow"
+    },
+    "lumen-charge": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "NG",
+        "scheme": "lumen-charge"
+    },
+    "orion-energy": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "",
+        "scheme": "orion-energy"
+    },
+    "powerpoint-ev": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "KE",
+        "scheme": "powerpoint-ev"
+    },
+    "raya-auto": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "EG",
+        "scheme": "raya"
+    },
+    "sene-charge": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "",
+        "scheme": "sene-charge"
+    },
+    "stak-charge": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "CO",
+        "scheme": "stak-charge"
+    },
+    "ebocharge": {
+        "languages": [
+            "en"
+        ],
+        "countryCode": "NG",
+        "scheme": "ebocharge"
+    },
+    "nexcharge": {
+        "languages": [
+            "en",
+            "tl"
+        ],
+        "countryCode": "PH",
+        "scheme": "nexcharge"
+    }
+}

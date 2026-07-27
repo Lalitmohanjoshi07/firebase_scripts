@@ -18,7 +18,7 @@ const db = admin.firestore();
 
 const LOCALIZATIONS_DIR = './localizations';
 const COLLECTION_NAME = 'localizations'; // You can change this if your collection is named differently (e.g., 'localizations')
-const TotalLocal = ["en","es","de","fr","it","hu","cs","pt","hy","bg","ar","he","is","mk","ne"]
+const TotalLocal = ["en", "es", "de", "fr", "it", "hu", "cs", "pt", "hy", "bg", "ar", "he", "is", "mk", "ne"]
 
 async function uploadLocalizations() {
     try {
@@ -81,7 +81,7 @@ async function uploadLocalizationsV2(locales: string[], country_code: string, fl
             const docRef = db.collection(COLLECTION_NAME).doc(langCode);
             const intermediateData = deepMerge(data1, data2);
             const data = deepMerge(intermediateData, data3);
-            await docRef.set(data , { merge: true });
+            await docRef.set(data, { merge: true });
 
             console.log(`✅ Successfully uploaded ${langCode} translations.`);
         }
@@ -115,6 +115,6 @@ function deepMerge(
     return result;
 }
 
-// uploadLocalizationsV2(['en',], 'AM', 'evolt')
+uploadLocalizationsV2(['en','tl'], 'PH', 'nexcharge')
 
-uploadLocalizations();
+// uploadLocalizations();

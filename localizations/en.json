@@ -1,6 +1,5 @@
 {
   "common": {
-    "welcome": "Welcome",
     "cancel": "Cancel",
     "save": "Save",
     "close": "Close",
@@ -12,10 +11,7 @@
     "continue": "Continue",
     "yes": "Yes",
     "no": "No",
-    "ok": "OK",
-    "loading": "Loading...",
     "search": "Search",
-    "filter": "Filter",
     "today": "Today",
     "tomorrow": "Tomorrow",
     "available": "Available",
@@ -42,15 +38,13 @@
     "notifications": "Notifications",
     "scan": "Scan",
     "explore": "Explore",
-    "phone_number": "Phone Number",
     "email": "Email",
-    "first_name": "First Name",
-    "last_name": "Last Name",
     "country": "Country",
     "language": "Language",
     "general": "General",
     "transaction": "Transaction",
-    "transactions": "Transactions"
+    "transactions": "Transactions",
+    "notification_profile": "Notification Profile"
   },
   "onboarding": {
     "title": "{appName} for your EV",
@@ -58,12 +52,6 @@
     "btn_title": "Get Started",
     "privacy_policies": "Privacy Policies :",
     "privacy_policies_sub": "By using the CAM EV Charging App and engaging in payment transactions, you acknowledge and agree to abide by these Payment Policies, including the no refunds policy.",
-    "find_chargers_title": "Find Chargers",
-    "find_chargers_sub_title": "Locate nearby EV chargers easily",
-    "start_charging_title": "Start Charging",
-    "start_charging_sub_title": "Charge your EV quickly and securely",
-    "track_sessions_title": "Track Sessions",
-    "track_sessions_sub_title": "Monitor your charging sessions in real time",
     "title1": "Charging Your Car\nin a Few Simple\nTaps",
     "sub_title1": "Start your charging session quickly and effortlessly",
     "title2": "The Nearest\nStations, at Your\nFingertips",
@@ -73,7 +61,6 @@
   },
   "login": {
     "log_in": "Log in",
-    "log_in_msg": "We'll send you a code - It keeps your account secure.",
     "country": "Country",
     "phone_number": "Phone number",
     "no_country_found": "No country found",
@@ -82,7 +69,8 @@
     "privacy_policy_msg": "By logging in, you agree to our",
     "privacy_policy": "Privacy policy.",
     "accept_privacy_policy": "Please accept the Privacy Policy.",
-    "error": "Something went wrong!"
+    "error": "Something went wrong!",
+    "log_in_msg": "We’ll send you a code - It keeps your account secure."
   },
   "otp_login": {
     "otp_sent_msg": "We just sent you an SMS",
@@ -95,9 +83,9 @@
     "resend_otp_in": "Resend OTP in {time}",
     "otp_resend": "OTP resend successful!",
     "try_social_login": "Note: If you are facing issues receiving SMS, please try social login.",
-    "info_social_login": "Didn't receive an OTP? Please try signing in using a social login.",
-    "info_login_again": "Didn't receive the OTP? Tap 'Resend OTP' to get a new one.",
-    "error": "Something went wrong!"
+    "error": "Something went wrong!",
+    "info_login_again": "Didn’t receive the OTP? Tap ‘Resend OTP’ to get a new one.",
+    "info_social_login": "Didn’t receive an OTP? Please try signing in using a social login."
   },
   "onboarding_form": {
     "heading": "Enter your personal details",
@@ -110,6 +98,7 @@
     "email": "Email",
     "email_check": "Enter the email",
     "email_valid_check": "Enter a valid email",
+    "phone_number_valid_check": "Enter a valid phone number",
     "save": "Save",
     "privacy_policy_msg": "Your data is protected with us, see",
     "privacy_policy": "Privacy policy",
@@ -120,7 +109,6 @@
     "social_security_check": "Enter the Social security number",
     "social_security_valid_check": "Enter a valid Social security number",
     "apartment_number": "Apartment number",
-    "apartment_number_placeholder": "Enter apartment number",
     "apartment_number_check": "Enter the Apartment number",
     "apartment_number_valid_check": "Enter a valid Apartment number",
     "id_type": "Identification type",
@@ -151,8 +139,9 @@
     "or": "or",
     "continue_google": "Continue with Google",
     "continue_apple": "Continue with Apple",
-    "communication_mail_info": "You will receive communication emails at the address above. If you'd like to use a different email, please enter it below.",
-    "cancel": "Cancel"
+    "cancel": "Cancel",
+    "communication_mail_info": "You will receive communication emails at the address above. If you’d like to use a different email, please enter it below.",
+    "onboarding_heading": "Enter your personal details"
   },
   "map": {
     "location": "Location",
@@ -227,7 +216,10 @@
     "error": "Something went wrong!",
     "try_again": "Try Again",
     "cancel": "Cancel",
-    "help": "Help"
+    "help": "Help",
+    "charging": "Charging",
+    "idling_waiting_info": "Idling Waiting",
+    "idling": "Idling"
   },
   "charging_summary": {
     "download_invoice": "Download invoice",
@@ -273,7 +265,6 @@
     "available_to_spend": "Available to spend",
     "view_all": "View all",
     "no_transaction": "No transaction yet",
-    "already_added": "already added",
     "add_payment_profiles": "Add payment profiles",
     "profiles": "Profiles",
     "shared_wallet": "Shared wallet",
@@ -282,9 +273,11 @@
     "payments": "Payments",
     "transactions": "Transactions",
     "add_profiles": "Add Profiles",
-    "profile": "Profile"
+    "profile": "Profile",
+    "already_added": "already added"
   },
   "profile": {
+    "profile": "Profile",
     "edit": "Edit",
     "account_settings": "Account settings",
     "scan_card_subtitle": "Coupon amount will be added to your wallet",
@@ -315,10 +308,14 @@
     "coupon_end_sub_string": "has been applied to your account.",
     "no_coupon_code": "Please enter a coupon or scan the code",
     "rfid_token": "Charge Cards",
-    "favourite_charger": "Favourite Chargers"
+    "favourite_charger": "Favourite Chargers",
+    "tn_c": "Terms and Conditions",
+    "coupon_code_lebel": "Enter Coupon Code"
   },
   "edit_profile": {
     "save": "Save",
+    "verify_phone_title": "Verify Your Phone Number",
+    "verify": "Verify",
     "click_picture": "Click Picture",
     "select_from_gallery": "Select From Gallary",
     "my_info": "My Info",
@@ -335,7 +332,9 @@
     "cpf_check": "Enter the CPF",
     "cpf_placeholder": "Your 11 digit CPF",
     "cpf_valid_check": "Enter a valid CPF",
-    "focus_tax_check": "Please select tax person first"
+    "focus_tax_check": "Please select tax person first",
+    "phone_verified": "Phone verified",
+    "phone_verification_success": "Phone number verified successfully."
   },
   "account_settings": {
     "heading": "Account settings",
@@ -448,9 +447,7 @@
   },
   "favourite": {
     "favourite_chargers": "Favourite Chargers",
-    "empty_list_msg": "Your favourites list is empty.",
-    "charger_marked_favourite": "Charger marked as favourite",
-    "removed_favourite": "Removed from favourites"
+    "empty_list_msg": "Your favourites list is empty."
   },
   "coming_soon": {
     "heading": "Coming soon"
@@ -492,7 +489,10 @@
     "start_time_placeholder": "Select time",
     "estimate_time_subtitle": "You are set - we will charge your car before your return based on grid capacity and timing.",
     "estimated_return": "Estimated return",
-    "estimated_return_info": "Kindly Provide your expected date and time for return in order to manage your charging effectively"
+    "estimated_return_info": "Kindly Provide your expected date and time for return in order to manage your charging effectively",
+    "ocpi_alert_msg_title": "Unable to start charging.",
+    "ocpi_alert_msg_sub_title": "Unable to start the charging session through the roaming partner at the moment. Please try again later.",
+    "non_ocpi_alert_msg_sub_title": "Cannot start charging at this moment. Please try again later."
   },
   "preparing_screen": {
     "please_connect": "Please connect",
@@ -542,7 +542,9 @@
     "start_date": "Start Date",
     "start_time": "Start Time",
     "repeat": "Repeat",
-    "repeat_on": "Repeat on"
+    "repeat_on": "Repeat on",
+    "daily": "Daily",
+    "weekly": "Weekly"
   },
   "active_reservation_check": {
     "active_reservation": "Active Reservation!",
@@ -616,7 +618,8 @@
     "expire_in": "Expires in",
     "pix_payment_success": "Pix payment completed successfully!",
     "session_expired": "Pix payment session expired.",
-    "copy_and_paste": "Copy and Paste"
+    "copy_and_paste": "Copy and Paste",
+    "supported_payment_methods": "Supported Payments Methods"
   },
   "auto_pay": {
     "cancel_popup_close": "Close",
@@ -625,8 +628,8 @@
     "monthly": "Monthly Top-Ups",
     "no_history": "No top-up history yet",
     "cancel_popup_heading": "Are you sure?",
-    "cancel_popup_subtitle": "Turning off auto top-up means your wallet won't be refilled automatically, and you may run out of balance when needed.",
-    "cancel_popup_confirm": "Cancel Auto Top-Up"
+    "cancel_popup_confirm": "Cancel Auto Top-Up",
+    "cancel_popup_subtitle": "Turning off auto top-up means your wallet won’t be refilled automatically, and you may run out of balance when needed."
   },
   "payment_success": {
     "info2": "Your TopUp is successful using saved payment profile",
@@ -711,7 +714,14 @@
   "notifications": {
     "notifications": "Notification",
     "no_notification": "No notification yet",
-    "read_all": "Read all"
+    "read_all": "Read all",
+    "charging_start": "Charging Start",
+    "charging_end": "Charging End",
+    "suspended_ev": "Suspended EV",
+    "suspended_evse": "Suspended EVSE",
+    "charging": "Charging",
+    "idling_time": "Idling Time",
+    "membership_added": "Membership Added"
   },
   "evse_status": {
     "available": "Available",
@@ -722,7 +732,9 @@
     "suspended_ev": "Suspended EV",
     "suspended_evse": "Suspended EVSE",
     "unavailable": "Unavailable",
-    "occupied": "Occupied"
+    "occupied": "Occupied",
+    "public": "Public",
+    "private": "Private"
   },
   "payment_option": {
     "heading": "Payment Profiles",
@@ -740,7 +752,8 @@
     "parent_wallet": "Parent Wallet",
     "profile_add_failed_title": "Failed to add payment profile",
     "profile_added_msg": "Payment profile successfully Added.",
-    "profile_added": "Added payment profile"
+    "profile_added": "Added payment profile",
+    "card": "Card"
   },
   "add_payment_profile": {
     "heading": "Add payment profile",
@@ -783,7 +796,10 @@
     "add_on": "Add-on",
     "billing_address": "Billing Address",
     "id_number": "ID Number",
-    "dv": "DV"
+    "dv": "DV",
+    "success": "Payment profile added successfully",
+    "skip_for_now": "Skip for now",
+    "test": "test"
   },
   "filter": {
     "filter": "Filters",
@@ -802,7 +818,8 @@
     "available_charger": "Available Charger",
     "ratings": "Ratings",
     "show_chargers": "Show {length} chargers",
-    "show_private_chargers": "Show private Chargers"
+    "show_private_chargers": "Show private Chargers",
+    "charging_availibilty": "Charging Availibility"
   },
   "evse_card": {
     "extensions": "+{extensionLength} extensions",
@@ -917,7 +934,6 @@
     "inactive": "Inactive"
   },
   "tariff": {
-    "unit_rate": "Energy Rate",
     "subscription_included": "Included in your subscription",
     "enjoy_unlimited_access": "Enjoy unlimited access",
     "legend": "Legend",
@@ -956,29 +972,15 @@
     "selling_price_msg": "This price is inclusive of electricity cost",
     "fixed_price": "Fixed kWh price",
     "electricity_price": "Electricity kWh price",
-    "selling_price": "Selling kWh price"
+    "selling_price": "Selling kWh price",
+    "service_rate": "Service Rate",
+    "unit_rate": "Energy rate"
   },
   "notifications_permission": {
     "notification_missing": "Notification permission missing!",
     "notification_enable": "Enable notification permission for {application}.",
     "app_permissions": "App Permissions",
     "idling_started_accumulate": "Idling fee has started to accumulate."
-  },
-  "general": {
-    "amenities": "Amenities",
-    "transaction_id": "Transaction Id",
-    "today": "Today",
-    "tomorrow": "Tomorrow",
-    "payment_method_changed": "Default payment method changed.",
-    "incorrect_url": "Incorrect URL",
-    "could_not_launch_uri": "Could not launch uri",
-    "no_data_found": "No data found",
-    "profile_updated": "Updated Profile",
-    "profile_missing_details": "Missing Profile Details!",
-    "profile_missing_details_msg": "Please updated your profile details",
-    "connect_support_team": "Connect to Support Team",
-    "profile_missing_details_payment_profile_msg": "Please update your payment profile details to continue.",
-    "error_message": "An error occurred"
   },
   "failed_response": {
     "incorrect_url": "Incorrect URL",
@@ -989,7 +991,14 @@
     "could_not_find_request": "Could not find request",
     "firebase_login_not_supported": "Firebase login not supported on this platform.",
     "twilio_otp_failed": "Twilio OTP failed:",
-    "sign_in_failed": "Sign in failed:"
+    "sign_in_failed": "Sign in failed:",
+    "phone_already_in_use": "This phone number is already in use.",
+    "phone_provider_already_linked": "Phone number cannot be changed because it is already linked to your sign-in method.",
+    "email_provider_already_linked": "Email cannot be changed because it is already linked to your sign-in method.",
+    "phone_number_not_matching": "This phone number does not match your signed-in account.",
+    "email_not_verified": "Verify your email before completing onboarding.",
+    "email_not_matching": "Use the same email address as your social sign-in account.",
+    "phone_already_linked_with_email": "This phone number is already linked to {linkedUserEmail}. Try signing in with that account."
   },
   "error_page": {
     "something_went_wrong": "Something went wrong",
@@ -1148,5 +1157,155 @@
     "notifications": "Notifications",
     "profile": "Profile",
     "chargers": "Chargers"
+  },
+  "user_stats": {
+    "user_stats": "User Stats",
+    "sessions_by_payment_method": "Sessions by Payment Method",
+    "total_top_up": "Total Top-up",
+    "added_till_date": "Added till date",
+    "this_month": "this month",
+    "discounts": "Discounts",
+    "saved": "Saved",
+    "in_charging_sessions": "in {count} charging sessions",
+    "spent": "Spent",
+    "top_up_vs_disputes": "Top-up vs Disputes",
+    "top_up": "Top-up",
+    "disputes": "Disputes",
+    "warning_high_dispute_rate": "Warning: High dispute rate detected!",
+    "session_quality": "Session Quality",
+    "successful": "Successful",
+    "failed": "Failed",
+    "warning_high_failure_rate": "Warning: High failure rate detected!",
+    "consumption_vs_sessions": "Consumption vs Sessions",
+    "sessions": "Sessions",
+    "consumption_kwh": "Consumption (kWh)",
+    "low_charging_efficiency": "Low charging efficiency detected",
+    "healthy_charging_efficiency": "Healthy charging efficiency",
+    "critical_sessions_no_energy": "Critical: Sessions not delivering energy",
+    "no_session_data": "No session data available",
+    "active_business": "Active Business",
+    "today": "Today",
+    "total": "Total",
+    "wallet": "Wallet",
+    "card": "Card",
+    "wallet_card": "Wallet / Card",
+    "distribution": "Distribution",
+    "details": "Details",
+    "savings_rate": "Savings rate",
+    "overall": "overall",
+    "visual_breakdown": "Visual Breakdown",
+    "total_disputed_amount": "Total disputed amount",
+    "dispute_cases": "Dispute cases",
+    "detected": "detected",
+    "hours": "Hours",
+    "critical": "Critical",
+    "success_threshold": "Success Threshold",
+    "total_consumption": "Total consumption",
+    "avg_per_session": "Average per session",
+    "low_failure_rate": "Low failure rate ({percentage}%)",
+    "average_failure_rate": "Average failure rate ({percentage}%)",
+    "high_failure_rate": "Warning: High failure rate ({percentage}%)",
+    "critical_failure_rate": "Critical: Very high failure rate ({percentage}%)"
+  },
+  "general": {
+    "amenities": "Amenities",
+    "transaction_id": "Transaction Id",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "payment_method_changed": "Default payment method changed.",
+    "incorrect_url": "Incorrect URL",
+    "could_not_launch_uri": "Could not launch uri",
+    "no_data_found": "No data found",
+    "profile_updated": "Updated Profile",
+    "profile_missing_details": "Missing Profile Details!",
+    "profile_missing_details_msg": "Please updated your profile details",
+    "connect_support_team": "Connect to Support Team",
+    "profile_missing_details_payment_profile_msg": "Please update your payment profile details to continue.",
+    "error_message": "An error occurred",
+    "profile_missing_phone": "Missing Phone Number",
+    "profile_missing_phone_msg": "Please update your phone number, this is used for fast communication.",
+    "verify_phone": "Verify Your Phone Number",
+    "verify_phone_msg": "You can verify your phone number and can use your phone number for quick login and communication."
+  },
+  "refer_friends": {
+    "title": "Refer Friends",
+    "earn_coins": "Earn {coins}",
+    "refer_and_earn": "REFER FRIENDS & EARN\nCHARGING CREDITS",
+    "invite_desc": "Invite friends to join the app and earn\nreward coins when they complete their first\ncharging session.",
+    "your_referral_code": "Your Referral Code",
+    "copied_to_clipboard": "Copied to clipboard",
+    "copy": "Copy",
+    "earn_reward_coins": "Earn Reward Coins",
+    "earn_reward_coins_desc": "Get coins for every successful referral and redeem them for charging credits.",
+    "save_charging_costs": "Save on Charging Costs",
+    "save_charging_costs_desc": "Use earned coins to reduce the cost of future charging sessions.",
+    "track_rewards": "Track Rewards",
+    "track_rewards_desc": "Monitor referrals, rewards earned, and available coin balance from one place.",
+    "share_referral_code": "Share Referral Code",
+    "share_msg": "Use my referral code {code} to get charging credits!",
+    "code_not_available": "Referral code not available",
+    "history_title": "Referral History",
+    "failed_to_load": "Failed to load history.\nPlease try again later.",
+    "no_history": "No referral history found.",
+    "referred": "Referred: {user}",
+    "referred_by": "Referred by: {user}",
+    "referral": "Referral",
+    "expired": "Expired",
+    "referral_code": "Referral Code",
+    "skip": "Skip",
+    "have_code": "Have a referral code?",
+    "enter_code_desc": "Enter the code below to link your account to the person who referred you.",
+    "enter_6_char": "Enter 6-character code",
+    "submit": "Submit",
+    "skip_for_now": "Skip for now",
+    "please_enter_code": "Please enter a referral code.",
+    "code_applied": "Referral code applied successfully!",
+    "failed_to_apply": "Failed to apply referral code.",
+    "invalid_code": "Invalid Referral Code",
+    "retry": "Retry"
+  },
+  "feedbackCard": {
+    "supportTicket": "Support Ticket",
+    "new": "New",
+    "processing": "Processing",
+    "resolved": "Resolved",
+    "ticketId": "Ticket ID:",
+    "viewDetails": "View details"
+  },
+  "feedbackHistory": {
+    "title": "Feedback & Support",
+    "tabHistory": "History",
+    "noHistory": "No history found"
+  },
+  "feedbackScreen": {
+    "title": "New Feedback",
+    "typeFeedback": "Type Feedback",
+    "feedback": "Feedback",
+    "complaint": "Complaint",
+    "selectSubCategory": "Select Sub-category (Type)",
+    "selectType": "Select Type",
+    "description": "Description",
+    "descriptionHint": "Describe your issue or feedback in details...",
+    "attachment": "Attachment",
+    "attachImage": "Attach Image (Max 5MB)",
+    "attachVideo": "Attach Video (Max 15MB)",
+    "browseFiles": "Browse mobile files or drop",
+    "submit": "Submit"
+  },
+  "feedbackDetails": {
+    "title": "Feedback Details",
+    "information": "Feedback Information",
+    "type": "Type:",
+    "status": "Status:",
+    "date": "Date:",
+    "description": "Description",
+    "attachments": "Attachments",
+    "cancelTicket": "Cancel Support Ticket"
+  },
+  "feedbackSuccess": {
+    "title": "Feedback submitted successfully.",
+    "subtitle": "Thank you for sharing your feedback with us.",
+    "ticketId": "Ticket ID:",
+    "goBack": "Go Back"
   }
 }

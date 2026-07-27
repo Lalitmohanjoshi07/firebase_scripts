@@ -1,6 +1,5 @@
 {
   "common": {
-    "welcome": "Добредојде",
     "cancel": "Откажи",
     "save": "Зачувај",
     "close": "Затвори",
@@ -12,10 +11,7 @@
     "continue": "Продолжи",
     "yes": "Да",
     "no": "Не",
-    "ok": "ОК",
-    "loading": "Се вчитува...",
     "search": "Пребарај",
-    "filter": "Филтри",
     "today": "Денес",
     "tomorrow": "Утре",
     "available": "Достапно",
@@ -42,15 +38,13 @@
     "notifications": "Известувања",
     "scan": "Скенирај",
     "explore": "Истражи",
-    "phone_number": "Телефонски број",
     "email": "Е-пошта",
-    "first_name": "Име",
-    "last_name": "Презиме",
     "country": "Земја",
     "language": "Јазик",
     "general": "Општо",
     "transaction": "Трансакција",
-    "transactions": "Трансакции"
+    "transactions": "Трансакции",
+    "notification_profile": "Notification Profile"
   },
   "onboarding": {
     "title": "{appName} за вашиот EV",
@@ -58,22 +52,15 @@
     "btn_title": "Започнете",
     "privacy_policies": "Политики за приватност",
     "privacy_policies_sub": "Прочитајте и прифатете ги политиките за приватност",
-    "find_chargers_title": "Пронајди полначи",
-    "find_chargers_sub_title": "Лоцирајте полначи во близина лесно",
-    "start_charging_title": "Започни полнење",
-    "start_charging_sub_title": "Полнете го вашиот EV брзо и безбедно",
-    "track_sessions_title": "Следење на сесии",
-    "track_sessions_sub_title": "Следете ги вашите сесии за полнење во реално време",
     "title1": "Полнење на вашиот автомобил\nсо неколку едноставни\nдопири",
     "sub_title1": "Започнете ја вашата сесија на полнење брзо и без напор",
     "title2": "Најблиските\nстаници, на дофат\nна раката",
-    "sub_title2": "Веднаш пронајдете и навигирајте до блиските станици за полнење",
+    "sub_title2": "Веднаш пронајдете и навигирајте до блиските станици за полнење.",
     "title3": "Патот е ваш,\nние ја обезбедуваме\nенергијата",
-    "sub_title3": "Возете со самодоверба, ние ја обезбедуваме енергијата за вашето патување"
+    "sub_title3": "Возете со самодоверба, ние ја обезбедуваме енергијата за вашето патување."
   },
   "login": {
     "log_in": "Најава",
-    "log_in_msg": "Ќе ви испратиме код – тоа ја штити вашата сметка.",
     "country": "Земја",
     "phone_number": "Телефонски број",
     "no_country_found": "Не е пронајдена земја",
@@ -82,7 +69,8 @@
     "privacy_policy_msg": "Со најавување се согласувате со нашата",
     "privacy_policy": "Политика за приватност.",
     "accept_privacy_policy": "Ја прифаќам политиката за приватност",
-    "error": "Нешто тргна наопаку!"
+    "error": "Нешто тргна наопаку!",
+    "log_in_msg": "Ќе ви испратиме код – тоа ја штити вашата сметка."
   },
   "otp_login": {
     "otp_sent_msg": "Токму што ви испративме SMS",
@@ -95,9 +83,9 @@
     "resend_otp_in": "Повторно испраќање OTP за {time}",
     "otp_resend": "OTP кодот е успешно повторно испратен!",
     "try_social_login": "Забелешка: Ако имате проблеми со примање SMS, обидете се да се најавите преку социјални мрежи.",
-    "info_social_login": "Не добивте код (OTP)? Ве молиме обидете се да се најавите преку социјални мрежи.",
+    "error": "Нешто тргна наопаку!",
     "info_login_again": "Не го добивте кодот (OTP)? Допрете „Испрати повторно“ за нов код.",
-    "error": "Нешто тргна наопаку!"
+    "info_social_login": "Не добивте код (OTP)? Ве молиме обидете се да се најавите преку социјални мрежи."
   },
   "onboarding_form": {
     "heading": "Внесете ги вашите лични податоци",
@@ -110,24 +98,24 @@
     "email": "Е-пошта",
     "email_check": "Внесете е-пошта",
     "email_valid_check": "Внесете валидна е-пошта",
+    "phone_number_valid_check": "Внесете валиден телефонски број",
     "save": "Зачувај",
     "privacy_policy_msg": "Вашите податоци се заштитени кај нас, видете ја",
     "privacy_policy": "Политиката за приватност",
     "terms_and_conditions_msg": "Се согласувам со",
-    "terms_and_conditions": "Општи услови и правила",
+    "terms_and_conditions": "Општи услови",
     "accept_tnc": "Најпрво согласете се со Општите услови.",
     "social_security": "Број на социјално осигурување",
     "social_security_check": "Внесете го бројот на социјално осигурување",
     "social_security_valid_check": "Внесете валиден број на социјално осигурување",
     "apartment_number": "Број на стан",
-    "apartment_number_placeholder": "Внесете број на стан",
     "apartment_number_check": "Внесете број на стан",
     "apartment_number_valid_check": "Внесете валиден број на стан",
     "id_type": "Тип на идентификација",
-    "id_type_placeholder": "Изберете тип на идентификација",
+    "id_type_placeholder": "Тип на идентификација",
     "id_type_check": "Ве молиме изберете тип на идентификација",
     "id_number": "Идентификациски број",
-    "id_number_placeholder": "Внесете идентификациски број",
+    "id_number_placeholder": "Идентификациски број",
     "id_number_check": "Внесете валиден идентификациски број",
     "department_name": "Име на департман",
     "department_name_placeholder": "Име на департман",
@@ -144,15 +132,16 @@
     "select_tax_regime": "Изберете даночен режим",
     "cfdi_use": "CFDI намена",
     "select_cfdi_use": "Изберете намена за CFDI",
-    "general_terms_and_conditions_msg": "Ве молиме прифатете ги општите услови и правила за да продолжите",
-    "general_terms_and_conditions": "Општи услови и правила",
+    "general_terms_and_conditions_msg": "Општи услови и правила",
+    "general_terms_and_conditions": "Општи услови",
     "communication_email": "Е-пошта за комуникација",
     "phone": "Телефонски број",
     "or": "или",
     "continue_google": "Продолжи со Google",
     "continue_apple": "Продолжи со Apple",
+    "cancel": "Откажи",
     "communication_mail_info": "Ќе добивате комуникациски е-пораки на горенаведената адреса. Ако сакате да користите друга е-пошта, внесете ја подолу.",
-    "cancel": "Откажи"
+    "onboarding_heading": "Внесете ги вашите лични податоци"
   },
   "map": {
     "location": "Локација",
@@ -167,7 +156,7 @@
     "denied_location": "Ве молиме дозволете пристап до локација во поставките.",
     "no_active_membership": "Нема активни членства",
     "cannot_load_private": "Не може да се вчитаат приватни полначи",
-    "location_permission_heading": "Недостасува дозвола за локација!",
+    "location_permission_heading": "Недостасува дозвола за известувања!",
     "enable_location_for": "Овозможете дозвола за локација за",
     "app_permission": "Дозволи на апликацијата",
     "chargers_length": "Полначи ({length})",
@@ -181,10 +170,11 @@
     "profile": "Профил"
   },
   "charging_progress": {
-    "error": "Нешто тргна наопаку!",
+    "unit_rate": "Тарифa по единица",
+    "at": "Во",
+    "time_cost": "Трошок за време",
+    "fixed_cost": "Почетна такса за полнење",
     "try_again_confirmation": "Дали сакате да се обидете повторно?",
-    "try_again": "Обиди се повторно",
-    "cancel": "Откажи",
     "stop_charging": "Престани со полнење",
     "stop_charging_title": "Дали сте сигурни?",
     "stop_charging_confirmation": "Дали навистина сакате да откажете? Полнењето ќе престане ако продолжите.",
@@ -192,7 +182,6 @@
     "stop_attempt_in_progress_title": "Ја запираме вашата сесија за полнење",
     "stop_attempt_rejected_message": "Сѐ уште не успеавме да ја запреме вашата сесија за полнење. Ве молиме почекајте {second} секунди пред да се обидете повторно.",
     "stop_attempt_in_progress_message": "Ја запираме вашата сесија за полнење. Ова може да потрае неколку моменти.",
-    "charging": "Полнење",
     "charging_at": "Моментално полните на",
     "network_disconnected": "Мрежата е исклучена",
     "network_disconnected_msg": "Нема достапна мрежна врска за статусот на полнење во живо. Можете да почекате или да ја завршите сесијата.",
@@ -201,7 +190,6 @@
     "suspended_evse_msg": "Полначот престана да испорачува енергија на возилото.",
     "suspended_ev": "EV е паузиран",
     "suspended_ev_msg": "Возилото престана да троши енергија од полначот.",
-    "help": "Помош",
     "charging_details": "Детали за полнењето",
     "charging_point": "Полнач",
     "time_elapsed": "Изминато време",
@@ -225,18 +213,16 @@
     "processing_request": "Вашето барање се обработува…",
     "wait_seconds": "Ве молиме почекајте {second} секунди пред да се обидете повторно.",
     "close": "Затвори",
-    "unit_rate": "Тарифa по единица",
-    "at": "Во",
-    "time_cost": "Трошок за време",
-    "fixed_cost": "Почетна такса за полнење",
-    "idling_waiting_info": "Наплатата за мирување ќе започне по одредено време"
+    "error": "Нешто тргна наопаку!",
+    "try_again": "Обиди се повторно",
+    "cancel": "Откажи",
+    "help": "Помош",
+    "charging": "Полнење",
+    "idling_waiting_info": "Мирување – во подготовка",
+    "idling": "Idling"
   },
   "charging_summary": {
     "download_invoice": "Преземи фактура",
-    "error": "Нешто тргна наопаку!",
-    "try_again_confirmation": "Во моментов не може да се преземе фактурата",
-    "try_again": "Обиди се повторно",
-    "help": "Помош",
     "billed": "Наплатено",
     "info_text": "За вашата сесија на полнење",
     "charging_session": "Сесија за полнење",
@@ -266,47 +252,51 @@
     "failed": "Нешто тргна наопаку!",
     "email_request_registered": "Барањето е регистрирано",
     "request_registered_description": "Вашето барање е успешно регистрирано. Фактура ќе ви биде испратена на е-пошта во најскоро време.",
+    "error": "Нешто тргна наопаку!",
+    "try_again_confirmation": "Во моментов не може да се преземе фактурата",
+    "try_again": "Обиди се повторно",
+    "help": "Помош",
     "starting_to_charge": "Полнењето започнува"
   },
   "payment": {
+    "total_balance": "Вкупно салдо",
+    "add_money": "Додај пари",
+    "on_hold": "Задржано салдо",
+    "available_to_spend": "Достапно за трошење",
+    "view_all": "Прикажи ги сите",
+    "no_transaction": "Сè уште нема трансакции",
+    "add_payment_profiles": "Додади профили за плаќање",
+    "profiles": "Профили",
+    "shared_wallet": "Споделен паричник",
     "wallet": "Паричник",
     "card": "Картичка",
     "payments": "Плаќања",
-    "total_balance": "Вкупно салдо",
-    "add_money": "Додади пари",
-    "on_hold": "Задржано салдо",
-    "available_to_spend": "Достапно за трошење",
     "transactions": "Трансакции",
-    "view_all": "Прикажи ги сите",
-    "no_transaction": "Сè уште нема трансакции",
-    "already_added": "веќе додадено",
-    "add_payment_profiles": "Додади профили за плаќање",
-    "profiles": "Профили",
-    "profile": "Профил",
     "add_profiles": "Додади профили",
-    "shared_wallet": "Споделен паричник"
+    "profile": "Профил",
+    "already_added": "веќе додадено"
   },
   "profile": {
     "profile": "Профил",
     "edit": "Уреди",
-    "general": "Општо",
-    "account_settings": "Поставки на сметката",
-    "your_charger": "Ваши полначи",
+    "account_settings": "Поставки на сметка",
+    "scan_card_subtitle": "Износот од купонот ќе биде додаден во вашиот паричник",
     "charging_history": "Историја на полнења",
     "reservation_history": "Историја на резервации",
-    "schedule_history": "Историја на закажувања",
     "support": "Поддршка",
     "logout": "Одјава",
     "logout_confirm_title": "Потврда за одјава!",
     "logout_confirm_msg": "Дали сте сигурни дека сакате да се одјавите?",
-    "yes": "Да",
-    "no": "Не",
+    "general": "Општо",
+    "your_charger": "Ваши полначи",
+    "schedule_history": "Историја на закажувања",
     "buy_charger": "Купи полнач",
     "other": "Друго",
     "help": "Помош",
-    "tnc": "Општи услови и правила",
+    "tnc": "Општи услови",
+    "yes": "Да",
+    "no": "Не",
     "payment_profiles": "Профили за плаќање",
-    "scan_card_subtitle": "Износот од купонот ќе биде додаден во вашиот паричник",
     "coupon_code_label": "Внесете купон код",
     "or": "ИЛИ",
     "scan": "Скенирај QR",
@@ -318,10 +308,16 @@
     "coupon_end_sub_string": "е применет на вашата сметка.",
     "no_coupon_code": "Ве молиме внесете купон или скенирајте код",
     "rfid_token": "Картички за полнење",
-    "favourite_charger": "Омилени полначи"
+    "favourite_charger": "Омилени полначи",
+    "tn_c": "Општи услови",
+    "coupon_code_lebel": "Внесете купон код"
   },
   "edit_profile": {
     "save": "Зачувај",
+    "verify_phone_title": "Verify Your Phone Number",
+    "verify": "Verify",
+    "click_picture": "Направи фотографија",
+    "select_from_gallery": "Избери од галерија",
     "my_info": "Мои податоци",
     "linked_phone": "Поврзан телефон",
     "first_name": "Име",
@@ -332,13 +328,13 @@
     "email": "Е-пошта",
     "email_check": "Внесете е-пошта",
     "email_valid_check": "Внесете валидна е-пошта",
-    "click_picture": "Направи фотографија",
-    "select_from_gallery": "Избери од галерија",
     "cpf": "CPF",
     "cpf_check": "Внесете го CPF",
     "cpf_placeholder": "Вашиот 11-цифрен CPF",
     "cpf_valid_check": "Внесете валиден CPF",
-    "focus_tax_check": "Ве молиме, прво изберете даночен обврзник"
+    "focus_tax_check": "Ве молиме, прво изберете даночен обврзник",
+    "phone_verified": "Phone verified",
+    "phone_verification_success": "Phone number verified successfully."
   },
   "account_settings": {
     "heading": "Поставки на сметка",
@@ -360,7 +356,6 @@
     "cancel": "Откажи"
   },
   "help": {
-    "help": "Помош",
     "title": "Како можеме да ви помогнеме?",
     "sub_title": "Изгледа дека се соочувате со проблем, но бидете сигурни дека сме тука за да ви помогнеме.",
     "contact_email": "Контакт е-пошта",
@@ -368,8 +363,9 @@
     "whatsapp": "WhatsApp",
     "social_support": "Поддршка преку социјални мрежи",
     "support_address": "Адреса за поддршка",
+    "subject": "Јас сум корисник на апликацијата {appName}. Потребна ми е помош.",
     "contact": "Контактирајте нè на е-пошта",
-    "subject": "Јас сум корисник на апликацијата {appName}. Потребна ми е помош."
+    "help": "Помош"
   },
   "reservation": {
     "history": "Историја",
@@ -431,7 +427,7 @@
     "booking_date": "Датум на резервација",
     "booking_time": "Време на резервација",
     "duration_reservation": "Времетраење на резервација",
-    "charge_point": "Место на полнење",
+    "charge_point": "Полнач",
     "charge_location": "Локација на полнење",
     "hold_amount": "Задржан износ",
     "at": "на({evse})",
@@ -446,14 +442,12 @@
     "flash_light": "Фенер",
     "flip_camera": "Смени камера",
     "failed_msg": "Неуспешно доделување",
-    "scan_qr": "Скенирај QR",
+    "scan_qr": "Скенирај",
     "scan": "Скенирај"
   },
   "favourite": {
     "favourite_chargers": "Омилени полначи",
-    "empty_list_msg": "Вашата листа со омилени е празна.",
-    "charger_marked_favourite": "Полначот е означен како омилен",
-    "removed_favourite": "Отстрането од омилени"
+    "empty_list_msg": "Вашата листа со омилени е празна."
   },
   "coming_soon": {
     "heading": "Наскоро"
@@ -495,7 +489,10 @@
     "start_time_placeholder": "Изберете време на почеток",
     "estimate_time_subtitle": "Проценето време",
     "estimated_return": "Проценето враќање",
-    "estimated_return_info": "Ова е проценка и може да варира"
+    "estimated_return_info": "Ова е проценка и може да варира",
+    "ocpi_alert_msg_title": "Unable to start charging.",
+    "ocpi_alert_msg_sub_title": "Unable to start the charging session through the roaming partner at the moment. Please try again later.",
+    "non_ocpi_alert_msg_sub_title": "Cannot start charging at this moment. Please try again later."
   },
   "preparing_screen": {
     "please_connect": "Ве молиме поврзете го",
@@ -543,7 +540,7 @@
     "invalid_time": "Невалидно време",
     "invalid_time_msg": "Ве молиме изберете време од сега до полноќ.",
     "start_date": "Датум на почеток",
-    "start_time": "Време на почеток",
+    "start_time": "Почетно време",
     "repeat": "Повтори",
     "repeat_on": "Повтори во"
   },
@@ -561,7 +558,7 @@
     "search_results": "Резултати од пребарување ({length})"
   },
   "quick_start_button": {
-    "start": "Започни",
+    "start": "Почеток",
     "error": "Нешто тргна наопаку!",
     "unable_to_start_charging_msg": "Во моментов не може да се започне со полнење. Процесот трае подолго од вообичаено.",
     "try_again_confirmation": "Дали сакате да се обидете повторно?",
@@ -628,8 +625,8 @@
     "monthly": "Месечни надополнувања",
     "no_history": "Сè уште нема историја на надополнувања",
     "cancel_popup_heading": "Дали сте сигурни?",
-    "cancel_popup_subtitle": "Исклучувањето на автоматското надополнување значи дека вашиот паричник нема да се надополнува автоматски и може да останете без салдо кога ќе ви биде потребно.",
-    "cancel_popup_confirm": "Откажи автоматско надополнување"
+    "cancel_popup_confirm": "Откажи автоматско надополнување",
+    "cancel_popup_subtitle": "Исклучувањето на автоматското надополнување значи дека вашиот паричник нема да се надополнува автоматски и може да останете без салдо кога ќе ви биде потребно."
   },
   "payment_success": {
     "info2": "Вашето надополнување е успешно извршено со користење на зачуваниот профил за плаќање",
@@ -648,7 +645,7 @@
     "credited": "Заведено во корист",
     "debited": "Заведено во задолжување",
     "against_your_available_balance": "На товар на вашето достапно салдо",
-    "to_your_available_balance": "Во ваше достапно салдо",
+    "to_your_available_balance": "Кон вашето достапно салдо",
     "dispute": "Оспори",
     "top_up": "Надополнување",
     "transaction_details": "Детали за трансакцијата",
@@ -679,7 +676,7 @@
   "reservation_history": {
     "heading": "Историја на резервации",
     "completed": "Завршени",
-    "active": "Активни",
+    "active": "Активно",
     "no_history": "Сè уште нема резервации",
     "no_active_reservation": "Нема активни резервации",
     "no_expired_reservation": "Нема истечени резервации",
@@ -714,18 +711,27 @@
   "notifications": {
     "notifications": "Известувања",
     "no_notification": "Сè уште нема известувања",
-    "read_all": "Означи ги сите како прочитани"
+    "read_all": "Означи ги сите како прочитани",
+    "charging_start": "Charging Start",
+    "charging_end": "Charging End",
+    "suspended_ev": "Suspended EV",
+    "suspended_evse": "Suspended EVSE",
+    "charging": "Charging",
+    "idling_time": "Idling Time",
+    "membership_added": "Membership Added"
   },
   "evse_status": {
-    "available": "Достапен",
-    "charging": "Се полни",
+    "available": "Достапно",
+    "charging": "Полнење",
     "preparing": "Се подготвува",
     "ready": "Подготвено",
     "finishing": "Завршува",
-    "suspended_ev": "Возилото е паузирано",
-    "suspended_evse": "Полначот е паузиран",
-    "unavailable": "Недостапен",
-    "occupied": "Зафатен"
+    "suspended_ev": "EV е паузиран",
+    "suspended_evse": "EVSE е паузиран",
+    "unavailable": "Недостапно",
+    "occupied": "Зафатен",
+    "public": "Public",
+    "private": "Private"
   },
   "payment_option": {
     "heading": "Профили за плаќање",
@@ -743,7 +749,8 @@
     "parent_wallet": "Главен паричник",
     "profile_add_failed_title": "Не успеа додавањето на профилот за плаќање",
     "profile_added_msg": "Профилот за плаќање е успешно додаден.",
-    "profile_added": "Додаден профил за плаќање"
+    "profile_added": "Додаден профил за плаќање",
+    "card": "Card"
   },
   "add_payment_profile": {
     "heading": "Додади профил за плаќање",
@@ -776,7 +783,6 @@
     "error": "Нешто тргна наопаку",
     "save_profile": "Зачувај профил",
     "heading2": "Поставки за профил за плаќање",
-    "test": "тест",
     "delete": "Избриши",
     "expiration_month": "Месец на истекување",
     "expiration_year": "Година на истекување",
@@ -787,7 +793,8 @@
     "add_on": "Додаток",
     "billing_address": "Адреса за наплата",
     "id_number": "Идентификациски број",
-    "dv": "Контролна цифра"
+    "dv": "Контролна цифра",
+    "test": "тест"
   },
   "filter": {
     "filter": "Филтри",
@@ -801,12 +808,13 @@
     "charging_types": "Типови на полнење",
     "ac": "AC",
     "dc": "DC",
-    "charging_availibilty": "Достапност за полнење",
+    "charging_availibility": "Достапност за полнење",
     "all_charger": "Сите полначи",
     "available_charger": "Достапни полначи",
     "ratings": "Оцени",
     "show_chargers": "Прикажи {length} полначи",
-    "show_private_chargers": "Прикажи приватни полначи"
+    "show_private_chargers": "Прикажи приватни полначи",
+    "charging_availibilty": "Достапност за полнење"
   },
   "evse_card": {
     "extensions": "+{extensionLength} продолжувања",
@@ -827,13 +835,13 @@
     "tag_line": "Допри за да ја активираш картичката за полнење",
     "status": "Статус",
     "assigned": "Доделена",
-    "active": "Активна",
+    "active": "Активно",
     "blocked": "Блокирана",
     "add_money": "Додади пари",
     "card_request_status_open": "Отворено",
     "card_request_status_in_progress": "Во тек",
     "card_request_status_rejected": "Одбиено",
-    "card_request_status_completed": "Завршено",
+    "card_request_status_completed": "Завршени",
     "card_request_status_unpaid": "Неплатено",
     "button_text_continue": "Продолжи",
     "scan_charge_station": "Скенирај QR на станицата за полнење",
@@ -917,11 +925,10 @@
     "unlimited": "Неограничено",
     "confirm_your_subscription": "Потврдете ја вашата претплата",
     "subscription_over": "Претплатата е завршена",
-    "active": "Активна",
+    "active": "Активно",
     "inactive": "Неактивна"
   },
   "tariff": {
-    "unit_rate": "Тарифa за енергија",
     "subscription_included": "Вклучено во вашата претплата",
     "enjoy_unlimited_access": "Уживајте во неограничен пристап",
     "legend": "Легенда",
@@ -955,34 +962,20 @@
     "heading": "Тарифа",
     "sub_heading": "Наведете го договорот што го имате со електродистрибуцијата за да видите колку трошите за полнење секој месец.",
     "utility_company_agreement": "Договор со електродистрибуција",
-    "fixed_price_msg": "Полначот е видлив на картата и други корисници можат да го користат по цена по kWh што ќе ја одредите.",
+    "fixed_price_msg": "Полначот е видлив на картата и може да го користат други корисници по цена по kWh што ќе ја одредите.",
     "electricity_price_msg": "Цената по kWh наведена во вашиот договор за електрична енергија",
     "selling_price_msg": "Оваа цена ги вклучува трошоците за електрична енергија",
     "fixed_price": "Фиксна цена по kWh",
     "electricity_price": "Цена на електрична енергија по kWh",
-    "selling_price": "Продажна цена по kWh"
+    "selling_price": "Продажна цена по kWh",
+    "service_rate": "Service Rate",
+    "unit_rate": "Тарифa за енергија"
   },
   "notifications_permission": {
     "notification_missing": "Недостасува дозвола за известувања!",
     "notification_enable": "Овозможете дозвола за известувања за {application}.",
     "app_permissions": "Дозволи на апликацијата",
     "idling_started_accumulate": "Таксата за мирување започна да се наплатува."
-  },
-  "general": {
-    "amenities": "Содржини",
-    "transaction_id": "ID на трансакција",
-    "today": "Денес",
-    "tomorrow": "Утре",
-    "payment_method_changed": "Стандардниот метод на плаќање е променет.",
-    "incorrect_url": "Невалидeн URL",
-    "could_not_launch_uri": "Не може да се отвори URI",
-    "no_data_found": "Нема пронајдени податоци",
-    "profile_updated": "Профилот е ажуриран",
-    "profile_missing_details": "Недостасуваат детали за профилот!",
-    "profile_missing_details_msg": "Ве молиме ажурирајте ги деталите за профилот.",
-    "connect_support_team": "Поврзете се со тимот за поддршка",
-    "profile_missing_details_payment_profile_msg": "Ве молиме пополнете ги недостасувачките податоци за профилот за плаќање",
-    "error_message": "Се појави грешка"
   },
   "failed_response": {
     "incorrect_url": "Невалидeн URL",
@@ -993,11 +986,18 @@
     "could_not_find_request": "Не може да се пронајде барањето",
     "firebase_login_not_supported": "Најавата преку Firebase не е поддржана на оваа платформа.",
     "twilio_otp_failed": "Twilio OTP не успеа:",
-    "sign_in_failed": "Најавата не успеа:"
+    "sign_in_failed": "Најавата не успеа:",
+    "phone_already_in_use": "This phone number is already in use.",
+    "phone_provider_already_linked": "Phone number cannot be changed because it is already linked to your sign-in method.",
+    "email_provider_already_linked": "Email cannot be changed because it is already linked to your sign-in method.",
+    "phone_number_not_matching": "This phone number does not match your signed-in account.",
+    "email_not_verified": "Verify your email before completing onboarding.",
+    "email_not_matching": "Use the same email address as your social sign-in account.",
+    "phone_already_linked_with_email": "This phone number is already linked to {linkedUserEmail}. Try signing in with that account."
   },
   "error_page": {
-    "something_went_wrong": "Нешто тргна наопаку!",
-    "try_again": "Обиди се повторно"
+    "something_went_wrong": "Нешто тргна наопаку",
+    "try_again": "Ве молиме, обидете се повторно подоцна"
   },
   "member_wallet": {
     "heading": "Паричник на член"
@@ -1152,5 +1152,118 @@
     "notifications": "Известувања",
     "profile": "Профил",
     "chargers": "Полначи"
+  },
+  "user_stats": {
+    "today": "Денес",
+    "wallet": "Паричник",
+    "card": "Картичка",
+    "details": "Детали",
+    "total_consumption": "Вкупна потрошувачка",
+    "low_failure_rate": "Low failure rate ({percentage}%)",
+    "average_failure_rate": "Average failure rate ({percentage}%)",
+    "high_failure_rate": "Warning: High failure rate ({percentage}%)",
+    "critical_failure_rate": "Critical: Very high failure rate ({percentage}%)",
+    "visual_breakdown": "Visual Breakdown"
+  },
+  "general": {
+    "amenities": "Содржини",
+    "transaction_id": "ID на трансакција",
+    "today": "Денес",
+    "tomorrow": "Утре",
+    "payment_method_changed": "Стандардниот метод на плаќање е променет.",
+    "incorrect_url": "Невалидeн URL",
+    "could_not_launch_uri": "Не може да се отвори URI",
+    "no_data_found": "Нема пронајдени податоци",
+    "profile_updated": "Профилот е ажуриран",
+    "profile_missing_details": "Недостасуваат детали за профилот!",
+    "profile_missing_details_msg": "Ве молиме ажурирајте ги деталите за профилот.",
+    "connect_support_team": "Поврзете се со тимот за поддршка",
+    "profile_missing_details_payment_profile_msg": "Ве молиме пополнете ги недостасувачките податоци за профилот за плаќање",
+    "error_message": "Се појави грешка",
+    "profile_missing_phone": "Missing Phone Number",
+    "profile_missing_phone_msg": "Please update your phone number, this is used for fast communication.",
+    "verify_phone": "Verify Your Phone Number",
+    "verify_phone_msg": "You can verify your phone number and can use your phone number for quick login and communication."
+  },
+  "refer_friends": {
+    "title": "Refer Friends",
+    "earn_coins": "Earn {coins}",
+    "refer_and_earn": "REFER FRIENDS & EARN\nCHARGING CREDITS",
+    "invite_desc": "Invite friends to join the app and earn\nreward coins when they complete their first\ncharging session.",
+    "your_referral_code": "Your Referral Code",
+    "copied_to_clipboard": "Copied to clipboard",
+    "copy": "Copy",
+    "earn_reward_coins": "Earn Reward Coins",
+    "earn_reward_coins_desc": "Get coins for every successful referral and redeem them for charging credits.",
+    "save_charging_costs": "Save on Charging Costs",
+    "save_charging_costs_desc": "Use earned coins to reduce the cost of future charging sessions.",
+    "track_rewards": "Track Rewards",
+    "track_rewards_desc": "Monitor referrals, rewards earned, and available coin balance from one place.",
+    "share_referral_code": "Share Referral Code",
+    "share_msg": "Use my referral code {code} to get charging credits!",
+    "code_not_available": "Referral code not available",
+    "history_title": "Referral History",
+    "failed_to_load": "Failed to load history.\nPlease try again later.",
+    "no_history": "No referral history found.",
+    "referred": "Referred: {user}",
+    "referred_by": "Referred by: {user}",
+    "referral": "Referral",
+    "expired": "Expired",
+    "referral_code": "Referral Code",
+    "skip": "Skip",
+    "have_code": "Have a referral code?",
+    "enter_code_desc": "Enter the code below to link your account to the person who referred you.",
+    "enter_6_char": "Enter 6-character code",
+    "submit": "Submit",
+    "skip_for_now": "Skip for now",
+    "please_enter_code": "Please enter a referral code.",
+    "code_applied": "Referral code applied successfully!",
+    "failed_to_apply": "Failed to apply referral code.",
+    "invalid_code": "Invalid Referral Code",
+    "retry": "Retry"
+  },
+  "feedbackCard": {
+    "supportTicket": "Support Ticket",
+    "new": "New",
+    "processing": "Processing",
+    "resolved": "Resolved",
+    "ticketId": "Ticket ID:",
+    "viewDetails": "View details"
+  },
+  "feedbackHistory": {
+    "title": "Feedback & Support",
+    "tabHistory": "History",
+    "noHistory": "No history found"
+  },
+  "feedbackScreen": {
+    "title": "New Feedback",
+    "typeFeedback": "Type Feedback",
+    "feedback": "Feedback",
+    "complaint": "Complaint",
+    "selectSubCategory": "Select Sub-category (Type)",
+    "selectType": "Select Type",
+    "description": "Description",
+    "descriptionHint": "Describe your issue or feedback in details...",
+    "attachment": "Attachment",
+    "attachImage": "Attach Image (Max 5MB)",
+    "attachVideo": "Attach Video (Max 15MB)",
+    "browseFiles": "Browse mobile files or drop",
+    "submit": "Submit"
+  },
+  "feedbackDetails": {
+    "title": "Feedback Details",
+    "information": "Feedback Information",
+    "type": "Type:",
+    "status": "Status:",
+    "date": "Date:",
+    "description": "Description",
+    "attachments": "Attachments",
+    "cancelTicket": "Cancel Support Ticket"
+  },
+  "feedbackSuccess": {
+    "title": "Feedback submitted successfully.",
+    "subtitle": "Thank you for sharing your feedback with us.",
+    "ticketId": "Ticket ID:",
+    "goBack": "Go Back"
   }
 }

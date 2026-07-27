@@ -17,6 +17,7 @@
     "upload-type": "npx ts-node upload_connector_type.ts",
     "upload-tax-catalog": "npx ts-node upload_tax_catalog.ts",
     "print-amenities": "npx ts-node print.ts",
-    "upload-localizations": "npx ts-node upload_localizations.ts"
+    "upload-localizations": "npx ts-node upload_localizations.ts",
+    "bulk-upload-localizations": "npx ts-node bulk_upload_localizations.ts"
   }
 }

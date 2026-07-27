@@ -1,6 +1,5 @@
 {
   "common": {
-    "welcome": "Dobrodošli",
     "cancel": "Otkaži",
     "save": "Sačuvaj",
     "close": "Zatvori",
@@ -12,10 +11,7 @@
     "continue": "Nastavi",
     "yes": "Da",
     "no": "Ne",
-    "ok": "U redu",
-    "loading": "Učitavanje...",
     "search": "Pretraži",
-    "filter": "Filter",
     "today": "Danas",
     "tomorrow": "Sutra",
     "available": "Dostupno",
@@ -42,15 +38,13 @@
     "notifications": "Obavještenja",
     "scan": "Skeniraj",
     "explore": "Istraži",
-    "phone_number": "Broj telefona",
     "email": "Email",
-    "first_name": "Ime",
-    "last_name": "Prezime",
     "country": "Država",
     "language": "Jezik",
     "general": "Opšte",
     "transaction": "Transakcija",
-    "transactions": "Transakcije"
+    "transactions": "Transakcije",
+    "notification_profile": "Notification Profile"
   },
   "onboarding": {
     "title": "{appName} za Vaš električni automobil",
@@ -58,12 +52,6 @@
     "btn_title": "Počnimo",
     "privacy_policies": "Politika privatnosti",
     "privacy_policies_sub": "Prihvatate uslove",
-    "find_chargers_title": "Pronađi punjače",
-    "find_chargers_sub_title": "Lako locirajte punjače u blizini",
-    "start_charging_title": "Započni punjenje",
-    "start_charging_sub_title": "Punite svoje električno vozilo brzo i sigurno",
-    "track_sessions_title": "Prati sesije",
-    "track_sessions_sub_title": "Pratite svoje sesije punjenja u realnom vremenu",
     "title1": "Punjenje vozila",
     "sub_title1": "Jednostavno punjenje",
     "title2": "Stanice u blizini",
@@ -73,17 +61,16 @@
   },
   "login": {
     "log_in": "Prijavi se",
-    "log_in_msg": "Poslaćemo Vam kod - to čuva sigurnost Vašeg računa.",
     "country": "Država",
     "phone_number": "Broj telefona",
     "no_country_found": "Država nije pronađena",
     "phone_number_req": "Unesite broj telefona",
     "send_code": "Pošalji kod",
     "privacy_policy_msg": "Prijavom se slažete s našim",
-    "privacy_policy": "Politika privatnosti",
+    "privacy_policy": "Politika privatnosti.",
     "accept_privacy_policy": "Prihvatite politiku privatnosti",
     "error": "Nešto je pošlo po zlu!",
-    "enter_valid_number": "Molimo unesite važeći broj telefona!"
+    "log_in_msg": "Poslaćemo Vam kod - to čuva sigurnost Vašeg računa."
   },
   "otp_login": {
     "otp_sent_msg": "Upravo smo Vam poslali SMS",
@@ -94,11 +81,11 @@
     "resend": "Pošalji ponovo",
     "resend_otp": "Pošalji jednokratni kod ponovo",
     "resend_otp_in": "Pošalji jednokratni kod ponovo za {time}",
-    "otp_resend": "Ponovno slanje jednokratnog koda uspješno!",
+    "otp_resend": "Ponovno slanje jednokratnog koda koda uspješno!",
     "try_social_login": "Pokušajte društvenu prijavu",
-    "info_social_login": "Niste dobili OTP? Pokušajte da se prijavite koristeći društvene mreže.",
+    "error": "Nešto je pošlo po zlu!",
     "info_login_again": "Niste dobili OTP? Dodirnite „Ponovo pošalji OTP“ da biste dobili novi.",
-    "error": "Nešto je pošlo po zlu!"
+    "info_social_login": "Niste dobili OTP? Pokušajte da se prijavite koristeći društvene mreže."
   },
   "onboarding_form": {
     "heading": "Unesite svoje lične podatke",
@@ -111,9 +98,10 @@
     "email": "Email",
     "email_check": "Unesite email",
     "email_valid_check": "Unesite validan email",
+    "phone_number_valid_check": "Unesite važeći broj telefona",
     "save": "Sačuvaj",
     "privacy_policy_msg": "Vaši podaci su kod nas zaštićeni, pogledajte",
-    "privacy_policy": "Politika privatnosti",
+    "privacy_policy": "Politika privatnosti.",
     "terms_and_conditions_msg": "Slažem se sa",
     "terms_and_conditions": "Uslovi korišćenja",
     "accept_tnc": "Potrebno je da prethodno prihvatite Uslove korišćenja.",
@@ -121,7 +109,6 @@
     "social_security_check": "Unesite JMBG",
     "social_security_valid_check": "Unesite važeći JMBG",
     "apartment_number": "Broj stana",
-    "apartment_number_placeholder": "Unesite broj stana",
     "apartment_number_check": "Unesite broj stana",
     "apartment_number_valid_check": "Nevažeći broj stana",
     "id_type": "Tip identifikacije",
@@ -146,14 +133,15 @@
     "cfdi_use": "CFDI",
     "select_cfdi_use": "Izaberite CFDI",
     "general_terms_and_conditions_msg": "Prihvatam uslove",
-    "general_terms_and_conditions": "Uslovi i odredbe",
+    "general_terms_and_conditions": "Uslovi korišćenja",
     "communication_email": "Email",
-    "phone": "Telefon",
+    "phone": "Broj telefona",
     "or": "ili",
     "continue_google": "Nastavi sa Google",
     "continue_apple": "Nastavi sa Apple",
+    "cancel": "Otkaži",
     "communication_mail_info": "Email za komunikaciju",
-    "cancel": "Otkaži"
+    "onboarding_heading": "Unesite svoje lične podatke"
   },
   "map": {
     "location": "Lokacija",
@@ -182,10 +170,11 @@
     "profile": "Profil"
   },
   "charging_progress": {
-    "error": "Nešto je pošlo po zlu!",
+    "unit_rate": "Cijena po jedinici",
+    "at": "Na",
+    "time_cost": "Trošak vremena",
+    "fixed_cost": "Naknada za početak punjenja",
     "try_again_confirmation": "Želite li pokušati ponovo?",
-    "try_again": "Pokušaj ponovo",
-    "cancel": "Otkaži",
     "stop_charging": "Zaustavi punjenje",
     "stop_charging_title": "Da li ste sigurni?",
     "stop_charging_confirmation": "Sigurni ste da želite otkazati? Punjenje će biti prekinuto ako nastavite.",
@@ -193,7 +182,6 @@
     "stop_attempt_in_progress_title": "Zaustavljanje sesije punjenja",
     "stop_attempt_rejected_message": "Pokušaj zaustavljanja nije uspeo. Sačekajte {second} sekundi.",
     "stop_attempt_in_progress_message": "Zaustavljamo sesiju punjenja.",
-    "charging": "Punjenje",
     "charging_at": "Punite se na lokaciji",
     "network_disconnected": "Mreža isključena",
     "network_disconnected_msg": "Nema mrežne veze za prikaz statusa punjenja uživo. Možete sačekati ili završiti sesiju.",
@@ -202,7 +190,6 @@
     "suspended_evse_msg": "Punjač je prestao da isporučuje energiju vozilu.",
     "suspended_ev": "Vozilo obustavilo punjenje",
     "suspended_ev_msg": "Vozilo je prestalo da povlači energiju iz punjača.",
-    "help": "Pomoć",
     "charging_details": "Detalji punjenja",
     "charging_point": "Tačka za punjenje",
     "time_elapsed": "Protekle vrijeme",
@@ -226,18 +213,16 @@
     "processing_request": "Obrada zahteva",
     "wait_seconds": "Sačekajte {second} sekundi",
     "close": "Zatvori",
-    "unit_rate": "Cijena po jedinici",
-    "at": "Na",
-    "time_cost": "Trošak vremena",
-    "fixed_cost": "Naknada za početak punjenja",
-    "idling_waiting_info": "Čekanje"
+    "error": "Nešto je pošlo po zlu!",
+    "try_again": "Pokušaj ponovo",
+    "cancel": "Otkaži",
+    "help": "Pomoć",
+    "charging": "Punjenje",
+    "idling_waiting_info": "Mirovanje - čekanje",
+    "idling": "Idling"
   },
   "charging_summary": {
     "download_invoice": "Preuzmi fakturu",
-    "error": "Nešto je pošlo po zlu!",
-    "try_again_confirmation": "Trenutno nije moguće preuzeti fakturu",
-    "try_again": "Pokušaj ponovo",
-    "help": "Pomoć",
     "billed": "Naplaćeno",
     "info_text": "Za Vašu sesiju punjenja",
     "charging_session": "Sesija punjenja",
@@ -264,50 +249,54 @@
     "offer_msg_2": "u ovoj sesiji.",
     "discount_applied": "Popust primijenjen ({percent}% popusta)",
     "request_invoice": "Zatraži fakturu",
-    "failed": "Došlo je do greške",
+    "failed": "Nešto je pošlo po zlu!",
     "email_request_registered": "Zahtev registrovan",
     "request_registered_description": "Faktura će uskoro biti poslata",
+    "error": "Nešto je pošlo po zlu!",
+    "try_again_confirmation": "Trenutno nije moguće preuzeti fakturu",
+    "try_again": "Pokušaj ponovo",
+    "help": "Pomoć",
     "starting_to_charge": "Početak punjenja"
   },
   "payment": {
-    "wallet": "Novčanik",
-    "card": "Kartica",
-    "payments": "Plaćanja",
     "total_balance": "Ukupni saldo",
     "add_money": "Dopuni novčanik",
     "on_hold": "Sredstva na čekanju",
     "available_to_spend": "Dostupno za trošenje",
-    "transactions": "Transakcije",
     "view_all": "Vidi sve",
     "no_transaction": "Još nema transakcija",
-    "already_added": "već dodato",
     "add_payment_profiles": "Dodaj profile za plaćanje",
     "profiles": "Profili",
-    "profile": "Profil",
+    "shared_wallet": "Deljeni novčanik",
+    "wallet": "Novčanik",
+    "card": "Kartica",
+    "payments": "Plaćanja",
+    "transactions": "Transakcije",
     "add_profiles": "Dodaj profile",
-    "shared_wallet": "Deljeni novčanik"
+    "profile": "Profil",
+    "already_added": "već dodato"
   },
   "profile": {
     "profile": "Profil",
     "edit": "Uredi",
-    "general": "Opšte",
-    "account_settings": "Postavke računa",
-    "your_charger": "Vaši punjači",
+    "account_settings": "Podešenja računa",
+    "scan_card_subtitle": "Iznos kupona bit će dodat u Vaš novčanik",
     "charging_history": "Istorija punjenja",
     "reservation_history": "Istorija rezervacija",
-    "schedule_history": "Istorija rasporeda",
     "support": "Podrška",
     "logout": "Odjava",
     "logout_confirm_title": "Potvrdi odjavu!",
     "logout_confirm_msg": "Jeste li sigurni da se želite odjaviti?",
-    "yes": "Da",
-    "no": "Ne",
+    "general": "Opšte",
+    "your_charger": "Vaši punjači",
+    "schedule_history": "Istorija rasporeda",
     "buy_charger": "Kupi punjač",
     "other": "Ostalo",
     "help": "Pomoć",
-    "tnc": "Opšti uslovi korišćenja",
+    "tnc": "Uslovi korišćenja",
+    "yes": "Da",
+    "no": "Ne",
     "payment_profiles": "Profili za plaćanje",
-    "scan_card_subtitle": "Iznos kupona bit će dodat u Vaš novčanik",
     "coupon_code_label": "Unesite kod kupona",
     "or": "ILI",
     "scan": "Skeniraj QR",
@@ -319,10 +308,16 @@
     "coupon_end_sub_string": "je primenjen na vaš nalog.",
     "no_coupon_code": "Molimo unesite kupon ili skenirajte kod",
     "rfid_token": "RFID kartice",
-    "favourite_charger": "Omiljeni punjači"
+    "favourite_charger": "Omiljeni punjači",
+    "tn_c": "Uslovi korišćenja",
+    "coupon_code_lebel": "Unesite kod kupona"
   },
   "edit_profile": {
     "save": "Sačuvaj",
+    "verify_phone_title": "Verify Your Phone Number",
+    "verify": "Verify",
+    "click_picture": "Snimi sliku",
+    "select_from_gallery": "Odaberi iz galerije",
     "my_info": "Moje informacije",
     "linked_phone": "Povezani telefon",
     "first_name": "Ime",
@@ -330,17 +325,16 @@
     "first_name_check": "Unesite ime",
     "last_name": "Prezime",
     "last_name_placeholder": "Vaše prezime",
-    "last_name_check": "Unesite prezime",
     "email": "Email",
     "email_check": "Unesite email",
     "email_valid_check": "Unesite validan email",
-    "click_picture": "Snimi sliku",
-    "select_from_gallery": "Odaberi iz galerije",
     "cpf": "CPF",
     "cpf_check": "Unesite CPF",
     "cpf_placeholder": "CPF broj",
     "cpf_valid_check": "Važeći CPF",
-    "focus_tax_check": "Prvo izaberite poreski tip"
+    "focus_tax_check": "Prvo izaberite poreski tip",
+    "phone_verified": "Phone verified",
+    "phone_verification_success": "Phone number verified successfully."
   },
   "account_settings": {
     "heading": "Podešenja računa",
@@ -362,7 +356,6 @@
     "cancel": "Otkaži"
   },
   "help": {
-    "help": "Pomoć",
     "title": "Kako Vam možemo pomoći?",
     "sub_title": "Izgleda da imate problem, ali ne brinite, tu smo da Vam pomognemo.",
     "contact_email": "Email kontakt",
@@ -370,13 +363,14 @@
     "whatsapp": "Whatsapp",
     "social_support": "Podrška",
     "support_address": "Adresa",
+    "subject": "Korisnik sam {appName} aplikacije. Trebam pomoć.",
     "contact": "Kontaktirajte nas putem emaila",
-    "subject": "Korisnik sam {appName} aplikacije. Trebam pomoć."
+    "help": "Pomoć"
   },
   "reservation": {
     "history": "Istorija",
     "reserve": "Rezerviši",
-    "reservation": "Rezervacija",
+    "reservation": "Rezervacija:",
     "overlapping_reservation": "Preklapanje rezervacija!",
     "close": "Zatvori",
     "reserve_charger": "Rezerviši punjač",
@@ -427,15 +421,15 @@
     "cancelled_msg": "Rezervacija uspješno otkazana"
   },
   "confirm_reservation_summary": {
-    "reservation": "Rezervacija",
+    "reservation": "Rezervacija:",
     "confirm_reservation": "Potvrdi rezervaciju",
     "booking_details": "Detalji rezervacije",
     "booking_date": "Datum",
     "booking_time": "Vreme",
     "duration_reservation": "Trajanje",
-    "charge_point": "Punkt punjenja",
-    "charge_location": "Lokacija",
-    "hold_amount": "Zadržani iznos",
+    "charge_point": "Tačka za punjenje",
+    "charge_location": "Lokacija punjenja",
+    "hold_amount": "Rezervisani iznos",
     "at": "u",
     "reservation_confirmed": "Rezervacija potvrđena",
     "slot_unavailable": "Termin nije dostupan",
@@ -448,14 +442,12 @@
     "flash_light": "Blic",
     "flip_camera": "Okreni kameru",
     "failed_msg": "Dodjela nije uspjela",
-    "scan_qr": "Skeniraj QR",
+    "scan_qr": "Skeniraj",
     "scan": "Skeniraj"
   },
   "favourite": {
     "favourite_chargers": "Omiljeni punjači",
-    "empty_list_msg": "Vaša lista favorita je prazna.",
-    "charger_marked_favourite": "Punjač označen kao omiljen",
-    "removed_favourite": "Uklonjeno iz omiljenih"
+    "empty_list_msg": "Vaša lista favorita je prazna."
   },
   "coming_soon": {
     "heading": "Uskoro"
@@ -497,7 +489,10 @@
     "start_time_placeholder": "Izaberite vreme",
     "estimate_time_subtitle": "Procena vremena punjenja",
     "estimated_return": "Procena povratka",
-    "estimated_return_info": "Unesite očekivano vreme povratka"
+    "estimated_return_info": "Unesite očekivano vreme povratka",
+    "ocpi_alert_msg_title": "Unable to start charging.",
+    "ocpi_alert_msg_sub_title": "Unable to start the charging session through the roaming partner at the moment. Please try again later.",
+    "non_ocpi_alert_msg_sub_title": "Cannot start charging at this moment. Please try again later."
   },
   "preparing_screen": {
     "please_connect": "Molimo povežite",
@@ -565,7 +560,7 @@
   "quick_start_button": {
     "start": "Počni",
     "error": "Nešto je pošlo po zlu!",
-    "unable_to_start_charging_msg": "Nije moguće pokrenuti punjenje u ovom trenutku. Traje duže nego obično.",
+    "unable_to_start_charging_msg": "Nije moguće pokrenuti punjenje u ovom trenutku. Obrada traje duže nego uobičajeno.",
     "try_again_confirmation": "Želite li pokušati ponovo?",
     "help": "Pomoć",
     "try_again": "Pokušaj ponovo",
@@ -621,7 +616,8 @@
     "expire_in": "Ističe za",
     "pix_payment_success": "Pix uspešan",
     "session_expired": "Sesija istekla",
-    "copy_and_paste": "Kopiraj i nalepi"
+    "copy_and_paste": "Kopiraj i nalepi",
+    "supported_payment_methods": "Podržani načini plaćanja"
   },
   "auto_pay": {
     "cancel_popup_close": "Zatvori",
@@ -630,8 +626,8 @@
     "monthly": "Mesečno",
     "no_history": "Nema istorije",
     "cancel_popup_heading": "Da li ste sigurni?",
-    "cancel_popup_subtitle": "Automatsko plaćanje će biti isključeno",
-    "cancel_popup_confirm": "Potvrdi"
+    "cancel_popup_confirm": "Potvrdi",
+    "cancel_popup_subtitle": "Automatsko plaćanje će biti isključeno"
   },
   "payment_success": {
     "info2": "Dopuna uspešna",
@@ -650,9 +646,9 @@
     "credited": "Odobreno",
     "debited": "Zaduženo",
     "against_your_available_balance": "Na teret Vašeg dostupnog salda",
-    "to_your_available_balance": "Na Vaš dostupni saldo",
+    "to_your_available_balance": "Na stanje",
     "dispute": "Spor",
-    "top_up": "Dopuni",
+    "top_up": "Dopuna",
     "transaction_details": "Detalji transakcije",
     "time": "Vrijeme",
     "transaction_status": "Status transakcije",
@@ -702,7 +698,7 @@
     "reservation_started": "Rezervacija započeta",
     "reservation_ended": "Rezervacija završena",
     "duration": "Trajanje",
-    "charge_point": "Stanica za punjenje",
+    "charge_point": "Tačka za punjenje",
     "you_paid": "Platili ste"
   },
   "active_reservation_card": {
@@ -710,13 +706,20 @@
     "reservation_ended": "Rezervacija završena",
     "duration": "Trajanje",
     "charge_point": "Tačka za punjenje",
-    "hold_amount": "Rezervirani iznos",
+    "hold_amount": "Rezervisani iznos",
     "cancel_reservation": "Otkaži rezervaciju"
   },
   "notifications": {
     "notifications": "Obavještenje",
     "no_notification": "Još nema obavještenja",
-    "read_all": "Pročitaj sve"
+    "read_all": "Pročitaj sve",
+    "charging_start": "Charging Start",
+    "charging_end": "Charging End",
+    "suspended_ev": "Suspended EV",
+    "suspended_evse": "Suspended EVSE",
+    "charging": "Charging",
+    "idling_time": "Idling Time",
+    "membership_added": "Membership Added"
   },
   "evse_status": {
     "available": "Dostupno",
@@ -727,7 +730,9 @@
     "suspended_ev": "Vozilo obustavilo punjenje",
     "suspended_evse": "Punjač obustavio punjenje",
     "unavailable": "Nedostupno",
-    "occupied": "Zauzeto"
+    "occupied": "Zauzeto",
+    "public": "Public",
+    "private": "Private"
   },
   "payment_option": {
     "heading": "Profili za plaćanje",
@@ -745,7 +750,8 @@
     "parent_wallet": "Glavni novčanik",
     "profile_add_failed_title": "Dodavanje profila za plaćanje nije uspjelo",
     "profile_added_msg": "Profil za plaćanje uspješno dodat.",
-    "profile_added": "Dodat profil za plaćanje"
+    "profile_added": "Dodat profil za plaćanje",
+    "card": "Card"
   },
   "add_payment_profile": {
     "heading": "Dodaj profil za plaćanje",
@@ -769,7 +775,7 @@
     "city": "Grad",
     "city_placeholder": "Grad",
     "country": "Država",
-    "line1": "Adresa (red 1)",
+    "line1": "Adresa",
     "line2": "Adresa (red 2)",
     "state": "Entitet / Kanton",
     "state_placeholder": "Entitet / Kanton",
@@ -778,7 +784,6 @@
     "error": "Nešto je pošlo po zlu",
     "save_profile": "Sačuvaj profil",
     "heading2": "Postavke profila za plaćanje",
-    "test": "test",
     "delete": "Obriši",
     "expiration_month": "Mesec isteka",
     "expiration_year": "Godina isteka",
@@ -789,7 +794,8 @@
     "add_on": "Dodatak",
     "billing_address": "Adresa",
     "id_number": "ID broj",
-    "dv": "DV"
+    "dv": "DV",
+    "test": "test"
   },
   "filter": {
     "filter": "Filteri",
@@ -803,15 +809,16 @@
     "charging_types": "Tipovi punjenja",
     "ac": "AC",
     "dc": "DC",
-    "charging_availibilty": "Dostupnost punjenja",
+    "charging_availibility": "Dostupnost punjenja",
     "all_charger": "Svi punjači",
     "available_charger": "Dostupni punjači",
     "ratings": "Ocjene",
     "show_chargers": "Prikaži {length} punjača",
-    "show_private_chargers": "Prikaži privatne punjače"
+    "show_private_chargers": "Prikaži privatne punjače",
+    "charging_availibilty": "Dostupnost punjenja"
   },
   "evse_card": {
-    "extensions": "+{extensionLength} proširenja",
+    "extensions": "\"=+{extensionLength} proširenja\"",
     "in_use": "U upotrebi",
     "soc": "({soc}%)"
   },
@@ -923,7 +930,6 @@
     "inactive": "Neaktivno"
   },
   "tariff": {
-    "unit_rate": "Cijena po jedinici",
     "subscription_included": "Uključeno u Vašu pretplatu",
     "enjoy_unlimited_access": "Uživajte u neograničenom pristupu",
     "legend": "Legenda",
@@ -962,29 +968,15 @@
     "selling_price_msg": "Ova cijena uključuje trošak električne energije",
     "fixed_price": "Fiksna cijena po kWh",
     "electricity_price": "Cijena struje po kWh",
-    "selling_price": "Prodajna cijena po kWh"
+    "selling_price": "Prodajna cijena po kWh",
+    "service_rate": "Service Rate",
+    "unit_rate": "Cijena po jedinici"
   },
   "notifications_permission": {
     "notification_missing": "Nedostaje dozvola za obavještenja!",
     "notification_enable": "Omogućite dozvolu za obavještenja za {application}.",
     "app_permissions": "Dozvole aplikacije",
     "idling_started_accumulate": "Naknada za mirovanje je počela da se obračunava."
-  },
-  "general": {
-    "amenities": "Sadržaji",
-    "transaction_id": "ID transakcije",
-    "today": "Danas",
-    "tomorrow": "Sutra",
-    "payment_method_changed": "Podrazumijevani način plaćanja promijenjen.",
-    "incorrect_url": "Pogrešan URL",
-    "could_not_launch_uri": "Nije moguće otvoriti URI",
-    "no_data_found": "Podaci nisu pronađeni",
-    "profile_updated": "Profil ažuriran",
-    "profile_missing_details": "Nedostaju podaci",
-    "profile_missing_details_msg": "Ažurirajte profil",
-    "connect_support_team": "Kontakt podrška",
-    "profile_missing_details_payment_profile_msg": "Ažurirajte profil za plaćanje",
-    "error_message": "Došlo je do greške"
   },
   "failed_response": {
     "incorrect_url": "Pogrešan URL",
@@ -995,11 +987,18 @@
     "could_not_find_request": "Nije moguće pronaći zahtjev",
     "firebase_login_not_supported": "Firebase prijava nije podržana na ovoj platformi.",
     "twilio_otp_failed": "Twilio jednokratni kod nije uspio:",
-    "sign_in_failed": "Prijava nije uspjela:"
+    "sign_in_failed": "Prijava nije uspjela:",
+    "phone_already_in_use": "This phone number is already in use.",
+    "phone_provider_already_linked": "Phone number cannot be changed because it is already linked to your sign-in method.",
+    "email_provider_already_linked": "Email cannot be changed because it is already linked to your sign-in method.",
+    "phone_number_not_matching": "This phone number does not match your signed-in account.",
+    "email_not_verified": "Verify your email before completing onboarding.",
+    "email_not_matching": "Use the same email address as your social sign-in account.",
+    "phone_already_linked_with_email": "This phone number is already linked to {linkedUserEmail}. Try signing in with that account."
   },
   "error_page": {
-    "something_went_wrong": "Došlo je do greške",
-    "try_again": "Pokušajte ponovo"
+    "something_went_wrong": "Nešto je pošlo po zlu",
+    "try_again": "Molimo pokušajte ponovo kasnije"
   },
   "member_wallet": {
     "heading": "Novčanik člana"
@@ -1154,5 +1153,118 @@
     "notifications": "Obavještenja",
     "profile": "Profil",
     "chargers": "Punjači"
+  },
+  "user_stats": {
+    "today": "Danas",
+    "wallet": "Novčanik",
+    "card": "Kartica",
+    "details": "Detalji",
+    "total_consumption": "Ukupna potrošnja",
+    "low_failure_rate": "Low failure rate ({percentage}%)",
+    "average_failure_rate": "Average failure rate ({percentage}%)",
+    "high_failure_rate": "Warning: High failure rate ({percentage}%)",
+    "critical_failure_rate": "Critical: Very high failure rate ({percentage}%)",
+    "visual_breakdown": "Visual Breakdown"
+  },
+  "general": {
+    "amenities": "Sadržaji",
+    "transaction_id": "ID transakcije",
+    "today": "Danas",
+    "tomorrow": "Sutra",
+    "payment_method_changed": "Podrazumijevani način plaćanja promijenjen.",
+    "incorrect_url": "Pogrešan URL",
+    "could_not_launch_uri": "Nije moguće otvoriti URI",
+    "no_data_found": "Podaci nisu pronađeni",
+    "profile_updated": "Profil ažuriran",
+    "profile_missing_details": "Nedostaju podaci",
+    "profile_missing_details_msg": "Ažurirajte profil",
+    "connect_support_team": "Kontakt podrška",
+    "profile_missing_details_payment_profile_msg": "Ažurirajte profil za plaćanje",
+    "error_message": "Došlo je do greške",
+    "profile_missing_phone": "Missing Phone Number",
+    "profile_missing_phone_msg": "Please update your phone number, this is used for fast communication.",
+    "verify_phone": "Verify Your Phone Number",
+    "verify_phone_msg": "You can verify your phone number and can use your phone number for quick login and communication."
+  },
+  "refer_friends": {
+    "title": "Refer Friends",
+    "earn_coins": "Earn {coins}",
+    "refer_and_earn": "REFER FRIENDS & EARN\nCHARGING CREDITS",
+    "invite_desc": "Invite friends to join the app and earn\nreward coins when they complete their first\ncharging session.",
+    "your_referral_code": "Your Referral Code",
+    "copied_to_clipboard": "Copied to clipboard",
+    "copy": "Copy",
+    "earn_reward_coins": "Earn Reward Coins",
+    "earn_reward_coins_desc": "Get coins for every successful referral and redeem them for charging credits.",
+    "save_charging_costs": "Save on Charging Costs",
+    "save_charging_costs_desc": "Use earned coins to reduce the cost of future charging sessions.",
+    "track_rewards": "Track Rewards",
+    "track_rewards_desc": "Monitor referrals, rewards earned, and available coin balance from one place.",
+    "share_referral_code": "Share Referral Code",
+    "share_msg": "Use my referral code {code} to get charging credits!",
+    "code_not_available": "Referral code not available",
+    "history_title": "Referral History",
+    "failed_to_load": "Failed to load history.\nPlease try again later.",
+    "no_history": "No referral history found.",
+    "referred": "Referred: {user}",
+    "referred_by": "Referred by: {user}",
+    "referral": "Referral",
+    "expired": "Expired",
+    "referral_code": "Referral Code",
+    "skip": "Skip",
+    "have_code": "Have a referral code?",
+    "enter_code_desc": "Enter the code below to link your account to the person who referred you.",
+    "enter_6_char": "Enter 6-character code",
+    "submit": "Submit",
+    "skip_for_now": "Skip for now",
+    "please_enter_code": "Please enter a referral code.",
+    "code_applied": "Referral code applied successfully!",
+    "failed_to_apply": "Failed to apply referral code.",
+    "invalid_code": "Invalid Referral Code",
+    "retry": "Retry"
+  },
+  "feedbackCard": {
+    "supportTicket": "Support Ticket",
+    "new": "New",
+    "processing": "Processing",
+    "resolved": "Resolved",
+    "ticketId": "Ticket ID:",
+    "viewDetails": "View details"
+  },
+  "feedbackHistory": {
+    "title": "Feedback & Support",
+    "tabHistory": "History",
+    "noHistory": "No history found"
+  },
+  "feedbackScreen": {
+    "title": "New Feedback",
+    "typeFeedback": "Type Feedback",
+    "feedback": "Feedback",
+    "complaint": "Complaint",
+    "selectSubCategory": "Select Sub-category (Type)",
+    "selectType": "Select Type",
+    "description": "Description",
+    "descriptionHint": "Describe your issue or feedback in details...",
+    "attachment": "Attachment",
+    "attachImage": "Attach Image (Max 5MB)",
+    "attachVideo": "Attach Video (Max 15MB)",
+    "browseFiles": "Browse mobile files or drop",
+    "submit": "Submit"
+  },
+  "feedbackDetails": {
+    "title": "Feedback Details",
+    "information": "Feedback Information",
+    "type": "Type:",
+    "status": "Status:",
+    "date": "Date:",
+    "description": "Description",
+    "attachments": "Attachments",
+    "cancelTicket": "Cancel Support Ticket"
+  },
+  "feedbackSuccess": {
+    "title": "Feedback submitted successfully.",
+    "subtitle": "Thank you for sharing your feedback with us.",
+    "ticketId": "Ticket ID:",
+    "goBack": "Go Back"
   }
 }

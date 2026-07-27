@@ -3,3 +3,5 @@ firebase_keys/*.json
 firebase_keys/*.txt
 result/
 arb/
+firebase_keys
+localizations
